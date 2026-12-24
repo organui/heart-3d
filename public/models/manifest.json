@@ -46,8 +46,8 @@
   },
   "runtime": {
     "file": "heart.glb",
-    "bytes": 2524400,
-    "sha256": "b80a727d022a4ab07ccfcf15caccc228eaccb6d69ec0e72923324946ac35a946"
+    "bytes": 491584,
+    "sha256": "891ff2a103018afb79562ba21e3787f2528462d5caf5ea6774989af66b91f4b7"
   },
   "structures": [
     {
